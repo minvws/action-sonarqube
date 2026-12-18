@@ -1,0 +1,53 @@
+publiccodeYmlVersion: "0.8"
+name: SonarQube Scanner GitHub Action
+url: https://github.com/minvws/action-sonarqube
+softwareType: addon
+developmentStatus: stable
+
+platforms:
+  - linux
+
+categories:
+  - it-development
+
+organisation:
+  uri: https://github.com/minvws
+  name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+description:
+  en:
+    localisedName: SonarQube Scanner GitHub Action
+    shortDescription: >-
+      GitHub Action that runs the SonarQube scanner with standardized branch,
+      fork and Dependabot handling.
+    longDescription: |
+      This reusable GitHub Action runs SonarQube scans in GitHub workflows. It
+      wraps the official SonarQube Scanner Action and standardizes details such
+      as providing the branch name to SonarQube for branch scans. Scans of pull
+      requests from forks or created by Dependabot are skipped by default, and
+      can be allowed explicitly. The project base directory for the analysis can
+      be configured.
+    features:
+      - Wraps the official SonarQube Scanner Action
+      - Passes the branch name for branch scans
+      - Skips pull requests from forks unless allowed
+      - Skips Dependabot pull requests unless allowed
+      - Configurable sonar.projectBaseDir
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Ministerie van Volksgezondheid, Welzijn en Sport
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
+
+dependsOn:
+  proprietary:
+    - name: GitHub Actions
